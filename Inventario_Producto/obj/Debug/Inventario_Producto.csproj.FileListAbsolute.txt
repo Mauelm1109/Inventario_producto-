@@ -1,0 +1,17 @@
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\Inventario_Producto.exe.config
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\Inventario_Producto.exe
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\Inventario_Producto.pdb
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\EntityFramework.dll
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\EntityFramework.xml
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.csproj.AssemblyReference.cache
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.Form1.resources
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.Properties.Resources.resources
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.csproj.GenerateResource.cache
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.csproj.CoreCompileInputs.cache
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventar.D316EF33.Up2Date
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.exe
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.pdb
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.exe.config
+C:\Users\marte\OneDrive\Documentos\Inventario_Producto\Inventario_Producto\obj\Debug\Inventario_Producto.presentación.form_agregar.resources
